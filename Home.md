@@ -45,11 +45,14 @@ Antes de comenzar la aplicación Ionic debes instalar y configurar algunos progr
  Usted debe elegir la que dice localhost, en nuestro caso la opcino *4*
 * Si tiene activado su Firewall de Windows, desplegará una ventana sobre alerta de seguridad
   le damos permitir acceso. 
-* Si nuestro Servidor JBoss no esta usando el puerto *https://127.0.0.1:8080 con el editor de textos de su preferencia abrimos la aplicación móvil para cambiar el puerto. 
+* Si nuestro Servidor JBoss no esta usando el puerto *http://127.0.0.1:8080* con el editor de textos de su preferencia abrimos la aplicación móvil para cambiar el puerto. 
 * Desplegará la siguiente estructura: IMAGEN app
 
 
-Abrimos el archivo *app.js* que se encuentra en la carpeta *www/js* 
+Abrimos el archivo *app.js* que se encuentra en la carpeta *www/js* y procedemos a cambiar el puerto....
+IMAGEN puerto
+
+Buscamos la direcciones url como muestra en la imagen y reemplazamos por el puerto que vamos a utilizar 
 
 ## Configurar plataforma
 
