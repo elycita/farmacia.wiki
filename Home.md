@@ -44,7 +44,7 @@ Antes de comenzar la aplicación Ionic debes instalar y configurar algunos progr
 
 ![](https://raw.githubusercontent.com/elycita/farmacia/master/ionicserve.JPG)
 
- Usted debe elegir la que dice localhost, en nuestro caso la opcino *4*
+ Usted debe elegir la que dice localhost, en nuestro caso la opción **4**  enter
 * Si tiene activado su Firewall de Windows, desplegará una ventana sobre alerta de seguridad
   le damos permitir acceso. 
 * Luego en el navegador le mostrará la siguiente imagen:
