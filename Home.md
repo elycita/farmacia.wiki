@@ -57,8 +57,8 @@ IMAGEN ACTUALIZAR
 
 * En caso de que no se muestre las imágenes de la aplicación es porque anteriormente al instalar el servidor JBoss cambiamos el puerto diferente al *8080* 
 * Si nuestro Servidor JBoss no esta usando el puerto *http://127.0.0.1:8080* con el editor de textos de su preferencia abrimos la aplicación móvil para cambiar el puerto. 
-* Desplegará la siguiente estructura: IMAGEN app
-
+* Desplegará la siguiente estructura: 
+![](https://raw.githubusercontent.com/elycita/farmacia/master/app.JPG)
 
 Abrimos el archivo *app.js* que se encuentra en la carpeta *www/js* y procedemos a cambiar el puerto....
 IMAGEN puerto
