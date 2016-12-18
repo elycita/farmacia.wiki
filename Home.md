@@ -39,29 +39,31 @@ Antes de comenzar la aplicación Ionic debes instalar y configurar algunos progr
 * Descargar la aplicación móvil del repositorio gith hub  FALTA ENLACCEEEE y copiar en una unidad de su equipo
 * Abrir la consola de comandos de Windows como administrador
 * Siguiente a esto iremos al directorio donde esta copiada nuestra aplicación móvil y listamos el contenido
-* Ejecutar el siguiente comando *ionic serve*
-* Le muestra las siguientes opciones  IMAGEN AQUI DE ionicserve
+* Ejecutar el siguiente comando **ionic serve**
+* Le muestra las siguientes opciones  
+
+![](https://raw.githubusercontent.com/elycita/farmacia/master/ionicserve.JPG)
 
  Usted debe elegir la que dice localhost, en nuestro caso la opcino *4*
 * Si tiene activado su Firewall de Windows, desplegará una ventana sobre alerta de seguridad
   le damos permitir acceso. 
 * Luego en el navegador le mostrará la siguiente imagen:
-  IMAGEN  mesas
+ 
+![](https://raw.githubusercontent.com/elycita/farmacia/master/mesas.JPG)
 
 * Para cambiar la presentación de la app *Click derecho inspeccionar* sobre la pantalla
  
-IMAGEN ACTUALIZAR
-
-
-
+![](https://raw.githubusercontent.com/elycita/farmacia/master/actualizar.JPG)
 
 * En caso de que no se muestre las imágenes de la aplicación es porque anteriormente al instalar el servidor JBoss cambiamos el puerto diferente al *8080* 
 * Si nuestro Servidor JBoss no esta usando el puerto *http://127.0.0.1:8080* con el editor de textos de su preferencia abrimos la aplicación móvil para cambiar el puerto. 
 * Desplegará la siguiente estructura: 
+
 ![](https://raw.githubusercontent.com/elycita/farmacia/master/app.JPG)
 
-Abrimos el archivo *app.js* que se encuentra en la carpeta *www/js* y procedemos a cambiar el puerto....
-IMAGEN puerto
+Abrimos el archivo *app.js* que se encuentra en la carpeta *heladeriabambi/www/js* y procedemos a cambiar el puerto....
+
+![](https://raw.githubusercontent.com/elycita/farmacia/master/puerto.JPG)
 
 Buscamos la direcciones url como muestra en la imagen y reemplazamos por el puerto que vamos a utilizar 
 
