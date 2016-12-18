@@ -25,11 +25,8 @@ Antes de comenzar la aplicación Ionic debes instalar y configurar algunos progr
  (https://nodejs.org/en/) 
 *      *Git*, Descargalo en [https://git-scm.com/downloads](https://git-scm.com/downloads)
 * Desde la consola de comando en windows (cmd) instalaremos : 
-**bower**
-`npm install bower -g `
-**gulp**   
-`npm install gulp -g`
-
+**bower** `npm install bower -g `
+* Luego que instala bower instalaremos **gulp** `npm install gulp -g`
 
 ## Instalación del Framework ionic	
 
